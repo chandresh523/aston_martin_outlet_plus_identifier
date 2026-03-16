@@ -1,0 +1,8 @@
+toml
+// In gradle/libs.versions.toml
+
+[versions]
+agp = "8.2.2"  // <-- Update this
+kotlin = "1.9.22" // <-- Update this
+coreKtx = "1.17.0"
+// ... rest of the file

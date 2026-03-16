@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="aston_dark_grey">#121212</color>
+    <color name="aston_green">#0B5345</color>
+    <color name="aston_silver">#D7DBDD</color>
+    <color name="accent_lime">#D4E157</color>
+    <color name="heritage_gold">#B7950B</color>
+    <color name="aston_matte_silver">#EEEEEE</color>
+</resources>

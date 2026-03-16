@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.AstonMartinOutlet" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/aston_green</item>
+        <item name="colorPrimaryVariant">@color/aston_dark_grey</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/aston_silver</item>
+        <item name="colorSecondaryVariant">@color/accent_lime</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor">@color/black</item>
+    </style>
+    <style name="ConfigLabel">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/aston_silver</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:layout_marginTop">16dp</item>
+    </style>
+
+    <style name="ConfigSpinner">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">54dp</item> <item name="android:backgroundTint">@color/aston_matte_silver</item> <item name="android:background">@android:drawable/btn_dropdown</item>
+        <item name="android:theme">@style/ThemeOverlay.AppCompat.Light</item>
+    </style>
+</resources>

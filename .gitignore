@@ -1,0 +1,6 @@
+venv/
+car_data/
+*.pth
+*.pt
+*.weights
+__pycache__/

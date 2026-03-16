@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/black"
+    android:gravity="center"
+    android:padding="32dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ASTON MARTIN"
+        android:fontFamily="sans-serif-black"
+        android:textColor="@color/white"
+        android:textSize="32sp"
+        android:letterSpacing="0.1"
+        android:layout_marginBottom="48dp"/>
+
+    <TextView
+        android:id="@+id/tvHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CREATE ACCOUNT"
+        android:textColor="@color/aston_green"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Gmail Address"
+        android:textColor="@color/aston_silver"
+        android:textSize="12sp"/>
+
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textEmailAddress"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/aston_green"
+        android:hint="user@gmail.com"
+        android:textColorHint="#555555"
+        android:layout_marginBottom="24dp"
+        android:minHeight="48dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Password"
+        android:textColor="@color/aston_silver"
+        android:textSize="12sp"/>
+
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textPassword"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/aston_green"
+        android:hint="********"
+        android:textColorHint="#555555"
+        android:layout_marginBottom="48dp"
+        android:minHeight="48dp"/>
+
+    <Button
+        android:id="@+id/btnMainAction"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="SIGN UP"
+        android:backgroundTint="@color/aston_green"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:letterSpacing="0.1"/>
+
+    <TextView
+        android:id="@+id/tvSwitchMode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Already have an account? Log In"
+        android:textColor="@color/aston_silver"
+        android:layout_marginTop="24dp"
+        android:textSize="14sp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+</LinearLayout>

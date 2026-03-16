@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@android:drawable/ic_menu_directions"
+            android:title="Showroom" />
+        <item
+            android:id="@+id/nav_wishlist"
+            android:icon="@android:drawable/ic_menu_save"
+            android:title="My Garage" />
+    </group>
+
+    <item android:title="Contact Dealership">
+        <menu>
+            <item
+                android:id="@+id/nav_sms"
+                android:icon="@android:drawable/ic_menu_call"
+                android:title="Text a Representative" />
+            <item
+                android:id="@+id/nav_email"
+                android:icon="@android:drawable/ic_dialog_email"
+                android:title="Email Support" />
+        </menu>
+    </item>
+
+</menu>

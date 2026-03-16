@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:clickable="true"
+    android:focusable="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/configToolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            app:titleTextColor="@color/white"
+            app:title="CONFIGURE"
+            app:navigationIcon="@drawable/ic_back_arrow"
+            app:navigationIconTint="@color/white">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="end"
+                android:orientation="horizontal">
+
+                <ImageButton
+                    android:id="@+id/btnPopupMenu"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:src="@android:drawable/ic_menu_share"
+                    app:tint="@color/white" />
+
+                <ImageButton
+                    android:id="@+id/btnOptionsManual"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:src="@drawable/ic_more_vert"
+                    app:tint="@color/white" />
+            </LinearLayout>
+        </com.google.android.material.appbar.MaterialToolbar>
+
+
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView android:text="EXTERIOR" android:textColor="@color/accent_lime" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16dp"/>
+
+                <TextView android:text="Paint Color" android:textColor="@color/aston_silver" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8dp"/>
+                <Spinner android:id="@+id/spinPaint" android:layout_width="match_parent" android:layout_height="50dp" android:background="@color/aston_matte_silver" android:layout_marginBottom="24dp"/>
+
+                <TextView android:text="Wheel Design" android:textColor="@color/aston_silver" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8dp"/>
+                <Spinner android:id="@+id/spinWheel" android:layout_width="match_parent" android:layout_height="50dp" android:background="@color/aston_matte_silver" android:layout_marginBottom="24dp"/>
+
+                <TextView android:text="Brake Calipers" android:textColor="@color/aston_silver" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8dp"/>
+                <Spinner android:id="@+id/spinCaliper" android:layout_width="match_parent" android:layout_height="50dp" android:background="@color/aston_matte_silver" android:layout_marginBottom="24dp"/>
+
+                <TextView android:text="Carbon Fiber Package" android:textColor="@color/aston_silver" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8dp"/>
+                <Spinner android:id="@+id/spinCarbon" android:layout_width="match_parent" android:layout_height="50dp" android:background="@color/aston_matte_silver" android:layout_marginBottom="24dp"/>
+
+                <TextView android:text="Roof Panel" android:textColor="@color/aston_silver" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="24dp"/>
+                <Spinner android:id="@+id/spinRoof" android:layout_width="match_parent" android:layout_height="50dp" android:background="@color/aston_matte_silver" android:layout_marginBottom="24dp"/>
+
+                <TextView android:text="INTERIOR" android:textColor="@color/accent_lime" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16dp" android:layout_marginTop="16dp"/>
+
+                <TextView android:text="Primary Leather" android:textColor="@color/aston_silver" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8dp"/>
+                <Spinner android:id="@+id/spinLeather" android:layout_width="match_parent" android:layout_height="50dp" android:background="@color/aston_matte_silver" android:layout_marginBottom="24dp"/>
+
+            </LinearLayout>
+        </ScrollView>
+
+        <Button
+            android:id="@+id/btnSaveConfig"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="SAVE CONFIGURATION"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:backgroundTint="@color/accent_lime"
+            android:layout_marginTop="16dp"/>
+
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

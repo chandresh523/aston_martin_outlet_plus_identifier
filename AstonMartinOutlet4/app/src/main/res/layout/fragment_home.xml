@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <ScrollView
+        android:id="@+id/mainScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:paddingBottom="0dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="32dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ASTON MARTIN"
+                    android:textColor="@color/white"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.1"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="POWER, BEAUTY, SOUL"
+                    android:textColor="#888888"
+                    android:textSize="10sp"
+                    android:letterSpacing="0.2"
+                    android:layout_marginTop="4dp"/>
+            </LinearLayout>
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none"
+                android:layout_marginBottom="32dp">
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <Button android:id="@+id/btnNavModels" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Models" style="@style/Widget.MaterialComponents.Button.TextButton" android:textColor="#DDFB56"/>
+                    <Button android:id="@+id/btnNavHeritage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Heritage" style="@style/Widget.MaterialComponents.Button.TextButton" android:textColor="#D4AF37"/>
+                    <Button android:id="@+id/btnNavAccessories" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Accessories" style="@style/Widget.MaterialComponents.Button.TextButton" android:textColor="#AAAAAA"/>
+                    <Button android:id="@+id/btnNavAbout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="About" style="@style/Widget.MaterialComponents.Button.TextButton" android:textColor="#AAAAAA"/>
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <TextView android:id="@+id/tvModelsHeader" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CURRENT MODELS" android:textColor="#DDFB56" android:textStyle="bold" android:textSize="14sp" android:layout_marginBottom="24dp"/>
+
+            <com.google.android.material.card.MaterialCardView android:id="@+id/cardDB12" android:layout_width="match_parent" android:layout_height="280dp" android:layout_marginBottom="24dp" app:cardCornerRadius="12dp" app:cardBackgroundColor="#141414" app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+                    <ImageView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:scaleType="centerCrop" android:src="@drawable/car_db12"/>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DB12" android:textColor="@color/white" android:textSize="20sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="The World's First Super Tourer" android:textColor="#AAAAAA" android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:id="@+id/cardVantage" android:layout_width="match_parent" android:layout_height="280dp" android:layout_marginBottom="24dp" app:cardCornerRadius="12dp" app:cardBackgroundColor="#141414" app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+                    <ImageView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:scaleType="centerCrop" android:src="@drawable/car_vantage"/>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Vantage" android:textColor="@color/white" android:textSize="20sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Engineered for Real Drivers" android:textColor="#AAAAAA" android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:id="@+id/cardDBX" android:layout_width="match_parent" android:layout_height="280dp" android:layout_marginBottom="24dp" app:cardCornerRadius="12dp" app:cardBackgroundColor="#141414" app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+                    <ImageView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:scaleType="centerCrop" android:src="@drawable/car_dbx"/>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DBX 707" android:textColor="@color/white" android:textSize="20sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="The Supercar of SUVs" android:textColor="#AAAAAA" android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:id="@+id/cardValhalla" android:layout_width="match_parent" android:layout_height="280dp" android:layout_marginBottom="24dp" app:cardCornerRadius="12dp" app:cardBackgroundColor="#141414" app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+                    <ImageView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:scaleType="centerCrop" android:src="@drawable/car_valhalla"/>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Valhalla" android:textColor="@color/white" android:textSize="20sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Hybrid Supercar" android:textColor="#AAAAAA" android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:id="@+id/cardDBS" android:layout_width="match_parent" android:layout_height="280dp" android:layout_marginBottom="24dp" app:cardCornerRadius="12dp" app:cardBackgroundColor="#141414" app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+                    <ImageView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:scaleType="centerCrop" android:src="@drawable/car_dbs"/>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DBS 770 Ultimate" android:textColor="@color/white" android:textSize="20sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ferocious V12 Power" android:textColor="#AAAAAA" android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:id="@+id/cardValkyrie" android:layout_width="match_parent" android:layout_height="280dp" android:layout_marginBottom="24dp" app:cardCornerRadius="12dp" app:cardBackgroundColor="#141414" app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+                    <ImageView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:scaleType="centerCrop" android:src="@drawable/car_valkyrie"/>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Valkyrie" android:textColor="@color/white" android:textSize="20sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="F1 Technology for the Road" android:textColor="#AAAAAA" android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+
+            <TextView android:id="@+id/tvHeritageHeader" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="HERITAGE COLLECTION" android:textColor="#D4AF37" android:textStyle="bold" android:textSize="14sp" android:layout_marginTop="24dp" android:layout_marginBottom="24dp"/>
+
+            <com.google.android.material.card.MaterialCardView android:id="@+id/cardDB5" android:layout_width="match_parent" android:layout_height="280dp" android:layout_marginBottom="24dp" app:cardCornerRadius="12dp" app:cardBackgroundColor="#141414" app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+                    <ImageView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:scaleType="centerCrop" android:src="@drawable/car_db5"/>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DB5" android:textColor="#D4AF37" android:textSize="20sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="The Global Icon" android:textColor="#AAAAAA" android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:id="@+id/cardOne77" android:layout_width="match_parent" android:layout_height="280dp" android:layout_marginBottom="24dp" app:cardCornerRadius="12dp" app:cardBackgroundColor="#141414" app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+                    <ImageView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:scaleType="centerCrop" android:src="@drawable/car_one77"/>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="One-77" android:textColor="#D4AF37" android:textSize="20sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ultimate Expression of Design" android:textColor="#AAAAAA" android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:id="@+id/cardVulcan" android:layout_width="match_parent" android:layout_height="280dp" android:layout_marginBottom="24dp" app:cardCornerRadius="12dp" app:cardBackgroundColor="#141414" app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+                    <ImageView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:scaleType="centerCrop" android:src="@drawable/car_vulcan"/>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Vulcan" android:textColor="#D4AF37" android:textSize="20sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Track-Only Hypercar" android:textColor="#AAAAAA" android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:id="@+id/cardLagonda" android:layout_width="match_parent" android:layout_height="280dp" android:layout_marginBottom="24dp" app:cardCornerRadius="12dp" app:cardBackgroundColor="#141414" app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+                    <ImageView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:scaleType="centerCrop" android:src="@drawable/car_lagonda"/>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Lagonda Taraf" android:textColor="#D4AF37" android:textSize="20sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="The Finest of Fast Cars" android:textColor="#AAAAAA" android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+
+            <TextView android:id="@+id/tvAccessoriesHeader" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="LIFESTYLE &amp; ACCESSORIES" android:textColor="@color/white" android:textStyle="bold" android:textSize="14sp" android:layout_marginTop="24dp" android:layout_marginBottom="24dp"/>
+
+            <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none" android:clipToPadding="false">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+
+                    <com.google.android.material.card.MaterialCardView android:id="@+id/cardAccWatch" android:layout_width="240dp" android:layout_height="240dp" android:layout_marginEnd="16dp" app:cardCornerRadius="12dp" app:cardBackgroundColor="#141414" app:strokeWidth="0dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+                            <ImageView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:scaleType="centerCrop" android:src="@drawable/acc_watch"/>
+                            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="AM Tourbillon" android:textColor="@color/white" android:textSize="16sp" android:textStyle="bold"/>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <com.google.android.material.card.MaterialCardView android:id="@+id/cardAccLuggage" android:layout_width="240dp" android:layout_height="240dp" android:layout_marginEnd="16dp" app:cardCornerRadius="12dp" app:cardBackgroundColor="#141414" app:strokeWidth="0dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+                            <ImageView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:scaleType="centerCrop" android:src="@drawable/acc_luggage"/>
+                            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Leather Luggage Set" android:textColor="@color/white" android:textSize="16sp" android:textStyle="bold"/>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <com.google.android.material.card.MaterialCardView android:id="@+id/cardAccHelmet" android:layout_width="240dp" android:layout_height="240dp" android:layout_marginEnd="16dp" app:cardCornerRadius="12dp" app:cardBackgroundColor="#141414" app:strokeWidth="0dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+                            <ImageView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:scaleType="centerCrop" android:src="@drawable/acc_helmet"/>
+                            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Racing Helmet" android:textColor="@color/white" android:textSize="16sp" android:textStyle="bold"/>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <com.google.android.material.card.MaterialCardView android:id="@+id/cardAccKey" android:layout_width="240dp" android:layout_height="240dp" android:layout_marginEnd="16dp" app:cardCornerRadius="12dp" app:cardBackgroundColor="#141414" app:strokeWidth="0dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+                            <ImageView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:scaleType="centerCrop" android:src="@drawable/acc_key"/>
+                            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sapphire ECU Key" android:textColor="@color/white" android:textSize="16sp" android:textStyle="bold"/>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <TextView android:id="@+id/tvAboutHeader" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ABOUT" android:textColor="@color/white" android:textStyle="bold" android:textSize="14sp" android:layout_marginTop="40dp" android:layout_marginBottom="16dp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Founded in 1913, Aston Martin is an iconic global brand synonymous with style, luxury, performance, and exclusivity. The British marque fuses the latest technology, exceptional hand craftsmanship, and beautiful design to produce critically acclaimed luxury models." android:textColor="#888888" android:lineSpacingExtra="6dp" android:layout_marginBottom="80dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabStreetSpotter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="24dp"
+        android:backgroundTint="#4CAF50"
+        android:src="@android:drawable/ic_menu_camera"
+        app:tint="@color/white"/>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
